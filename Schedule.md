@@ -1,0 +1,1 @@
+Details coming soon!  The core hours of the workshop will be 12:00 - 17:00 UK time (BST - GMT+1)
