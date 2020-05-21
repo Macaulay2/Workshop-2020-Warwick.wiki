@@ -1,8 +1,8 @@
 ## Useful Commands:
 
-* git clone https://github.com/Macaulay2/Workshop-2020-Cleveland.git clones the workshop repository; effectively, it creates a local copy on your filesystem. You should run this command in the folder you want to contain the "Workshop-2020-Cleveland" folder.
-* cd Workshop-2020-Cleveland/ navigates to the cloned workshop repository folder.
-* git branch checks what branch you're on
+* '\git clone https://github.com/Macaulay2/Workshop-2020-Warwick.git' clones the workshop repository; effectively, it creates a local copy on your filesystem. You should run this command in the folder you want to contain the "Workshop-2020-Cleveland" folder.
+* 'cd Workshop-2020-Warwick/' navigates to the cloned workshop repository folder.
+* 'git branch' checks what branch you're on
 * git checkout -b BranchName makes a copy of the branch you're on, names it BranchName, and checks it out.
 * git status Checks the tracking status of files in your local branch (what is or is not staged for commit)
 * git add File and git add Directory adds the file or a directory to the list of files staged for commit
