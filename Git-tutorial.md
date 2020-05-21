@@ -7,5 +7,6 @@
 * git status Checks the tracking status of files in your local branch (what is or is not staged for commit)
 * git add File and git add Directory adds the file or a directory to the list of files staged for commit
 * git commit -m "Your Message Here" commits the files to the local copy of your branch with a commit message
-git push pushes the commit to the remote copy of your branch
-git push --set-upstream origin BranchName sets up remote tracking when you push the branch BranchName for the first time
+* git push pushes the commit to the remote copy of your branch
+* git push --set-upstream origin BranchName sets up remote tracking when you push the branch BranchName for the first time
+
