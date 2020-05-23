@@ -1,6 +1,6 @@
 _(Alphabetical order by last name)_
 
-* [Carlos Am\'endola](http://www.carlos-amendola.com)
+* [Carlos Améndola](http://www.carlos-amendola.com)
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
 * [Michael Hoff](https://www.math.uni-sb.de/ag/schreyer/index.php/people/researchers/74-michael-hahn)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
