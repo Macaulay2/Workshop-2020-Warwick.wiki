@@ -1,5 +1,6 @@
 _(Alphabetical order by last name)_
 
+* [Michael Hoff](https://www.math.uni-sb.de/ag/schreyer/index.php/people/researchers/74-michael-hahn)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * [Doug Torrance](https://webwork.piedmont.edu/~dtorrance/)
