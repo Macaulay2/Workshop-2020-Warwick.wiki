@@ -1,7 +1,7 @@
 Details coming soon!
 
 
-###Khovanskii Bases
+### Khovanskii Bases
 
 ### Toric Vector Bundles
 * Gregory G. Smith
