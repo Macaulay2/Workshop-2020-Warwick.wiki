@@ -1,6 +1,7 @@
 _(Alphabetical order by last name)_
 
 * [Carlos Améndola](http://www.carlos-amendola.com)
+* [Michael Burr](https://cecas.clemson.edu/~burr2/)
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
 * [Michael Hoff](https://www.math.uni-sb.de/ag/schreyer/index.php/people/researchers/74-michael-hahn)
 * [Edin Liđan](https://github.com/EdinLidjan)
