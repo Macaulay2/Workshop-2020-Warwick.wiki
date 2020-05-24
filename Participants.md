@@ -7,5 +7,6 @@ _(Alphabetical order by last name)_
 * [Edin Liđan](https://github.com/EdinLidjan)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
+* [Alicia Tocino](http://www.aliciatocino.com)
 * [Doug Torrance](https://webwork.piedmont.edu/~dtorrance/)
 * Magdalena Zielenkiewicz
