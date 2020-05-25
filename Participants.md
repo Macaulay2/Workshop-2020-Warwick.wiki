@@ -4,6 +4,7 @@ _(Alphabetical order by last name)_
 * [Alessio Borzì](https://sites.google.com/view/alessioborzi/)
 * [Michael Burr](https://cecas.clemson.edu/~burr2/)
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
+* [Tim Duff](https://timduff35.github.io/timduff35/)
 * [Claudia Fevola](https://www.mis.mpg.de/nlalg/members/claudia-fevola.html)
 * [Kriti Goel](https://sites.google.com/view/kritigoel)
 * [Michael Hoff](https://www.math.uni-sb.de/ag/schreyer/index.php/people/researchers/74-michael-hahn)
