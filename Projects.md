@@ -13,3 +13,7 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 ### Tropical Geometry
 * Diane Maclagan
 * Kalina Mincheva
+
+### K3 surfaces 
+The goal is to implement known unirational constructions of lattice polarized K3 surfaces. 
+* Michael Hoff
