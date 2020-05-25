@@ -6,6 +6,7 @@ _(Alphabetical order by last name)_
 * [Michael Hoff](https://www.math.uni-sb.de/ag/schreyer/index.php/people/researchers/74-michael-hahn)
 * [Edin Liđan](https://github.com/EdinLidjan)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
+* [Mahrud Sayrafi](https://math.umn.edu/~mahrud/)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * [Alicia Tocino](http://www.aliciatocino.com)
 * [Doug Torrance](https://webwork.piedmont.edu/~dtorrance/)
