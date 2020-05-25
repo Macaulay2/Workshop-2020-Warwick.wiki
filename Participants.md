@@ -1,6 +1,7 @@
 _(Alphabetical order by last name)_
 
 * [Carlos Améndola](http://www.carlos-amendola.com)
+* [Alessio Borzì](https://sites.google.com/view/alessioborzi/)
 * [Michael Burr](https://cecas.clemson.edu/~burr2/)
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
 * [Claudia Fevola](https://www.mis.mpg.de/nlalg/members/claudia-fevola.html)
@@ -14,4 +15,3 @@ _(Alphabetical order by last name)_
 * [Alicia Tocino](http://www.aliciatocino.com)
 * [Doug Torrance](https://webwork.piedmont.edu/~dtorrance/)
 * Magdalena Zielenkiewicz
-* [Alessio Borzì](https://sites.google.com/view/alessioborzi/)
