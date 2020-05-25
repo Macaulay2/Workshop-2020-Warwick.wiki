@@ -1,4 +1,4 @@
-Details coming soon!
+More details coming soon!  
 
 
 ### Khovanskii Bases
