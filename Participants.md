@@ -18,6 +18,7 @@ _(Alphabetical order by last name)_
 * [Edin Liđan](https://github.com/EdinLidjan)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
 * [Yelena Mandelshtam](https://math.berkeley.edu/~yelena/)
+* [Abhiram Natarajan](https://abhiramnatarajan.github.io/)
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud/)
 * [Frank-Olaf Schreyer](https://www.math.uni-sb.de/ag/schreyer/)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
