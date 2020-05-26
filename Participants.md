@@ -11,6 +11,7 @@ _(Alphabetical order by last name)_
 * [Luis David Garcia Puente](https://www.shsu.edu/ldg005/)
 * [Kriti Goel](https://sites.google.com/view/kritigoel)
 * [Lorenzo Guerrieri](https://www.researchgate.net/profile/Lorenzo_Guerrieri2)
+
 * [Andreas Hochenegger](http://sites.sns.it/hochenegger/)
 * [Michael Hoff](https://www.math.uni-sb.de/ag/schreyer/index.php/people/researchers/74-michael-hahn)
 * [Kisun Lee](https://people.math.gatech.edu/~klee669/index.html)
@@ -20,6 +21,7 @@ _(Alphabetical order by last name)_
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud/)
 * [Frank-Olaf Schreyer](https://www.math.uni-sb.de/ag/schreyer/)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
+* Sohail Iqbal 
 * [Daniel Smolkin](http://dan.smolk.in)
 * [Alicia Tocino](http://www.aliciatocino.com)
 * [Doug Torrance](https://webwork.piedmont.edu/~dtorrance/)
@@ -28,4 +30,4 @@ _(Alphabetical order by last name)_
 * [Paul Zinn-Justin](https://blogs.unimelb.edu.au/paul-zinn-justin/)
 * Fereshteh Bahadorykhalily
 * Harshit J Motwani
-* Sohail Iqbal 
+
