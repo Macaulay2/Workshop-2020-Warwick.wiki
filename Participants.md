@@ -1,6 +1,7 @@
 _(Alphabetical order by last name)_
 
 * [Carlos Améndola](http://www.carlos-amendola.com)
+* Fereshteh Bahadorykhalily
 * [Iman Bahmani J](http://calvino.polito.it/~imanbj)
 * [Alessio Borzì](https://sites.google.com/view/alessioborzi/)
 * [Michael Burr](https://cecas.clemson.edu/~burr2/)
@@ -11,16 +12,18 @@ _(Alphabetical order by last name)_
 * [Luis David Garcia Puente](https://www.shsu.edu/ldg005/)
 * [Kriti Goel](https://sites.google.com/view/kritigoel)
 * [Lorenzo Guerrieri](https://www.researchgate.net/profile/Lorenzo_Guerrieri2)
-
 * [Andreas Hochenegger](http://sites.sns.it/hochenegger/)
 * [Michael Hoff](https://www.math.uni-sb.de/ag/schreyer/index.php/people/researchers/74-michael-hahn)
+* [Petr Hruby](https://petrhruby97.github.io/)
 * [Kisun Lee](https://people.math.gatech.edu/~klee669/index.html)
 * [Edin Liđan](https://github.com/EdinLidjan)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
 * [Yelena Mandelshtam](https://math.berkeley.edu/~yelena/)
+* Harshit J Motwani
 * [Abhiram Natarajan](https://abhiramnatarajan.github.io/)
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud/)
 * [Frank-Olaf Schreyer](https://www.math.uni-sb.de/ag/schreyer/)
+* Nima Shirinbayan
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * Sohail Iqbal 
 * [Daniel Smolkin](http://dan.smolk.in)
@@ -29,7 +32,7 @@ _(Alphabetical order by last name)_
 * [Daniele Turchetti](https://www.mathstat.dal.ca/~dturchetti/)
 * Magdalena Zielenkiewicz
 * [Paul Zinn-Justin](https://blogs.unimelb.edu.au/paul-zinn-justin/)
-* Fereshteh Bahadorykhalily
-* Harshit J Motwani
-* Nima Shirinbayan
+
+
+
 
