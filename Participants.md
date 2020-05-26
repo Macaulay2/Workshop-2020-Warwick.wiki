@@ -1,6 +1,7 @@
 _(Alphabetical order by last name)_
 
 * [Carlos Améndola](http://www.carlos-amendola.com)
+* [Iman Bahmani J](http://calvino.polito.it/~imanbj)
 * [Alessio Borzì](https://sites.google.com/view/alessioborzi/)
 * [Michael Burr](https://cecas.clemson.edu/~burr2/)
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
