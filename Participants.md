@@ -10,7 +10,6 @@ _(Alphabetical order by last name)_
 * [Michael Hoff](https://www.math.uni-sb.de/ag/schreyer/index.php/people/researchers/74-michael-hahn)
 * [Edin Liđan](https://github.com/EdinLidjan)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
-* [Ritvik Ramkumar](https://math.berkeley.edu/~ritvik/)
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud/)
 * [Frank-Olaf Schreyer](https://www.math.uni-sb.de/ag/schreyer/)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
