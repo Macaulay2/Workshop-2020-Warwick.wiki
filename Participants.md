@@ -22,3 +22,4 @@ _(Alphabetical order by last name)_
 * [Daniele Turchetti](https://www.mathstat.dal.ca/~dturchetti/)
 * Magdalena Zielenkiewicz
 * [Paul Zinn-Justin](https://blogs.unimelb.edu.au/paul-zinn-justin/)
+* Fereshteh Bahadorykhalily
