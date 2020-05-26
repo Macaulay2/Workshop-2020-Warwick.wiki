@@ -15,4 +15,5 @@ _(Alphabetical order by last name)_
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * [Alicia Tocino](http://www.aliciatocino.com)
 * [Doug Torrance](https://webwork.piedmont.edu/~dtorrance/)
+* [Daniele Turchetti](https://www.mathstat.dal.ca/~dturchetti/)
 * Magdalena Zielenkiewicz
