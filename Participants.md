@@ -17,6 +17,7 @@ _(Alphabetical order by last name)_
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud/)
 * [Frank-Olaf Schreyer](https://www.math.uni-sb.de/ag/schreyer/)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
+* [Daniel Smolkin](http://dan.smolk.in)
 * [Alicia Tocino](http://www.aliciatocino.com)
 * [Doug Torrance](https://webwork.piedmont.edu/~dtorrance/)
 * [Daniele Turchetti](https://www.mathstat.dal.ca/~dturchetti/)
