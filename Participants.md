@@ -9,6 +9,7 @@ _(Alphabetical order by last name)_
 * [Claudia Fevola](https://www.mis.mpg.de/nlalg/members/claudia-fevola.html)
 * [Kriti Goel](https://sites.google.com/view/kritigoel)
 * [Lorenzo Guerrieri](https://www.researchgate.net/profile/Lorenzo_Guerrieri2)
+* [Andreas Hochenegger](http://sites.sns.it/hochenegger/)
 * [Michael Hoff](https://www.math.uni-sb.de/ag/schreyer/index.php/people/researchers/74-michael-hahn)
 * [Edin Liđan](https://github.com/EdinLidjan)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
