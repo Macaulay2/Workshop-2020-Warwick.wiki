@@ -7,6 +7,7 @@ _(Alphabetical order by last name)_
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
 * [Tim Duff](https://timduff35.github.io/timduff35/)
 * [Claudia Fevola](https://www.mis.mpg.de/nlalg/members/claudia-fevola.html)
+* [Francesca Gandini](https://sites.google.com/a/umich.edu/gandini/)
 * [Kriti Goel](https://sites.google.com/view/kritigoel)
 * [Lorenzo Guerrieri](https://www.researchgate.net/profile/Lorenzo_Guerrieri2)
 * [Andreas Hochenegger](http://sites.sns.it/hochenegger/)
