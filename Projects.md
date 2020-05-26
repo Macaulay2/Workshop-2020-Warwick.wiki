@@ -2,8 +2,8 @@ More details coming soon!
 
 ### Algebraic Statistics
 Study of probabilistic graphical models has been a success story in Algebraic Statistics. Two possible goals are advancing the following projects involving Graphical Models:
-- Package for MLE computation
-- Package implementing multi-treks and higher order tensors 
+1. Package for MLE computation
+2. Package implementing multi-treks and higher order tensors 
 * Carlos Améndola
 * Luis David García Puente
 
