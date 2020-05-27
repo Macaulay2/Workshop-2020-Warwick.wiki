@@ -34,6 +34,7 @@ _(Alphabetical order by last name)_
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * Sohail Iqbal 
 * [Daniel Smolkin](http://dan.smolk.in)
+* Giovanni Staglianò
 * [Alicia Tocino](http://www.aliciatocino.com)
 * [Doug Torrance](https://webwork.piedmont.edu/~dtorrance/)
 * [Daniele Turchetti](https://www.mathstat.dal.ca/~dturchetti/)
@@ -42,7 +43,6 @@ _(Alphabetical order by last name)_
 * [Paul Zinn-Justin](https://blogs.unimelb.edu.au/paul-zinn-justin/)
 * [Timothy Xu](https://www.linkedin.com/in/TimothyXu/)
 * Claudia De Lazzari
-
 
 
 
