@@ -6,3 +6,9 @@ Details coming soon!  The core hours of the workshop will be 12:00 - 17:00 UK ti
 * 13:00-15:00 Introduction to M2 / Projects
 * 15:30-16:00 Introduction to Git / Projects
 
+### Tuesday
+* 12:00-12:50 informal learn M2 group / Projects
+* 13:00-13:50 Introduction to packages / Projects
+* 14:00-15:00 Spotlight on a few packages 
+* 15:00-17:00 Projects
+
