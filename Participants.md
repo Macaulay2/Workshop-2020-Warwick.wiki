@@ -23,6 +23,7 @@ _(Alphabetical order by last name)_
 * [Yelena Mandelshtam](https://math.berkeley.edu/~yelena/)
 * Harshit J Motwani
 * [Abhiram Natarajan](https://abhiramnatarajan.github.io/)
+* [Abhishek Pandey](abhishek3031pandey@gmail.com)
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud/)
 * [Frank-Olaf Schreyer](https://www.math.uni-sb.de/ag/schreyer/)
 * [Tim Seynnaeve](https://www.mis.mpg.de/combag/members/tim-seynnaeve.html)
