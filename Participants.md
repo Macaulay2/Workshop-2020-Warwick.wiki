@@ -7,6 +7,7 @@ _(Alphabetical order by last name)_
 * [Michael Burr](https://cecas.clemson.edu/~burr2/)
 * [Laurent Busé](http://www-sop.inria.fr/members/Laurent.Buse/)
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
+* [Lorenzo De Biase](https://lorenzodebiase.weebly.com/)
 * [Tim Duff](https://timduff35.github.io/timduff35/)
 * [Claudia Fevola](https://www.mis.mpg.de/nlalg/members/claudia-fevola.html)
 * [Francesca Gandini](https://sites.google.com/a/umich.edu/gandini/)
@@ -40,7 +41,7 @@ _(Alphabetical order by last name)_
 * [Paul Zinn-Justin](https://blogs.unimelb.edu.au/paul-zinn-justin/)
 * [Timothy Xu](https://www.linkedin.com/in/TimothyXu/)
 * Claudia De Lazzari
-* [Lorenzo De Biase](https://lorenzodebiase.weebly.com/)
+
 
 
 
