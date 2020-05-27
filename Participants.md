@@ -5,7 +5,7 @@ _(Alphabetical order by last name)_
 * [Iman Bahmani J](http://calvino.polito.it/~imanbj)
 * [Alessio Borzì](https://sites.google.com/view/alessioborzi/)
 * [Michael Burr](https://cecas.clemson.edu/~burr2/)
-* [Laurent Busé] (http://www-sop.inria.fr/members/Laurent.Buse/)
+* [Laurent Busé](http://www-sop.inria.fr/members/Laurent.Buse/)
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
 * [Tim Duff](https://timduff35.github.io/timduff35/)
 * [Claudia Fevola](https://www.mis.mpg.de/nlalg/members/claudia-fevola.html)
