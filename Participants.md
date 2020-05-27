@@ -9,6 +9,7 @@ _(Alphabetical order by last name)_
 * [Laurent Busé](http://www-sop.inria.fr/members/Laurent.Buse/)
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
 * [Lorenzo De Biase](https://lorenzodebiase.weebly.com/)
+* [Adam Czapliński](https://www.uni-siegen.de/fb6/numerik/nmitarbeiter/czaplinski/)
 * [Tim Duff](https://timduff35.github.io/timduff35/)
 * [Claudia Fevola](https://www.mis.mpg.de/nlalg/members/claudia-fevola.html)
 * [Francesca Gandini](https://sites.google.com/a/umich.edu/gandini/)
