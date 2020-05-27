@@ -24,6 +24,7 @@ _(Alphabetical order by last name)_
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud/)
 * [Frank-Olaf Schreyer](https://www.math.uni-sb.de/ag/schreyer/)
 * Nima Shirinbayan
+* [Anurag Singh] (https://sites.google.com/site/anuragshomepage/)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * Sohail Iqbal 
 * [Daniel Smolkin](http://dan.smolk.in)
