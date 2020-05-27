@@ -15,6 +15,7 @@ _(Alphabetical order by last name)_
 * [Andreas Hochenegger](http://sites.sns.it/hochenegger/)
 * [Michael Hoff](https://www.math.uni-sb.de/ag/schreyer/index.php/people/researchers/74-michael-hahn)
 * [Petr Hruby](https://petrhruby97.github.io/)
+* [Olga Kuznetsova](https://okuznetsova.com)
 * [Kisun Lee](https://people.math.gatech.edu/~klee669/index.html)
 * [Edin Liđan](https://github.com/EdinLidjan)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
