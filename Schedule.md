@@ -12,3 +12,22 @@ Details coming soon!  The core hours of the workshop will be 12:00 - 17:00 UK ti
 * 14:00-15:00 Spotlight on a few packages 
 * 15:00-17:00 Projects
 
+### Wednesday
+* 12:00-13:00 Projects
+* 13:00-14:00 Ask Mike and Dan
+* 14:00-15:30 Projects
+* 15:30-17:00 Documentation session
+
+### Thursday
+* 12:00-13:00 Projects
+* 13:00-14:00 Ask Mike and Dan
+* 14:00-16:00 Projects
+* 16:00-17:00 Group Presentations
+
+### Friday
+* 12:00-12:30 Ask Mike and Dan 
+* 12:30-15:00 Projects
+* 15:00-16:00 Presentations
+* 16:00-17:00 What next/wrap-up
+
+
