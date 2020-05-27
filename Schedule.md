@@ -1,4 +1,6 @@
-Details coming soon!  The core hours of the workshop will be 12:00 - 17:00 UK time (BST - GMT+1)
+The core hours of the workshop will be 12:00 - 17:00 UK time (BST - GMT+1)
+
+All times are UK times (BST - GMT+1).  Add 1 for CEST, and subtract 5 for EDT.
 
 ### Monday 
 * 12:00-12:30  Welcome
