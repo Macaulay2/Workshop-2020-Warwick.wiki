@@ -41,12 +41,16 @@ The goal is to implement known unirational constructions of lattice polarized K3
 * Mahrud Sayrafi
 * Lorenzo De Biase
 
-###Uniform parameterization of Moduli Spaces
+### Uniform parameterization of Moduli Spaces
 * Frank Schreyer
 * Hans-Christian v.Bothmer
 
-###Numerical
+### Numerical
 * Anton Leykin
 * Laurent Busé
 * Erika Pirnes
+
+### Bugfinding/Infrastructure
+* Paul Zinn-Justin
+* Douglas Torrance
 
