@@ -1,4 +1,4 @@
-More names coming soon!  
+If your name is missing, add it to the group you would prefer to join.  If you move groups, move your name here!
 
 ### Algebraic Statistics
 Study of probabilistic graphical models has been a success story in Algebraic Statistics. Two possible goals are advancing the following projects involving Graphical Models:
@@ -31,6 +31,8 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 * Aaron Dall
 * Martí Salat Moltó
 * Edin Liđan
+* Emil Sköldberg
+
 
 
 
@@ -91,7 +93,12 @@ The goal is to implement known unirational constructions of lattice polarized K3
 * Laurent Busé
 * Erika Pirnes
 * Justin Chen
-* 
+* Iman Bahmani Jafarloo
+* Roser Homs Pons
+* Kisun Lee
+* Petr Hruby
+* Tomas Pajdla
+* Anurag Singh
 
 ### Bugfinding/Infrastructure
 * Paul Zinn-Justin
