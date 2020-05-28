@@ -39,6 +39,7 @@ _(Alphabetical order by last name)_
 * Giovanni Staglianò
 * [Alicia Tocino](http://www.aliciatocino.com)
 * [Doug Torrance](https://webwork.piedmont.edu/~dtorrance/)
+* Ellie Thieu
 * [Daniele Turchetti](https://www.mathstat.dal.ca/~dturchetti/)
 *  Dharm Veer
 * Magdalena Zielenkiewicz
