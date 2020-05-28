@@ -31,7 +31,6 @@ _(Alphabetical order by last name)_
 * [Abhiram Natarajan](https://abhiramnatarajan.github.io/)
 * [Abhishek Pandey](abhishek3031pandey@gmail.com)
 * [Erika Pirnes](https://sites.google.com/view/erikapirnes)
-* [Ritvik Ramkumar](https://math.berkeley.edu/~ritvik)
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud/)
 * [Frank-Olaf Schreyer](https://www.math.uni-sb.de/ag/schreyer/)
 * [Tim Seynnaeve](https://www.mis.mpg.de/combag/members/tim-seynnaeve.html)
