@@ -1,4 +1,4 @@
-More details coming soon!  
+More names coming soon!  
 
 ### Algebraic Statistics
 Study of probabilistic graphical models has been a success story in Algebraic Statistics. Two possible goals are advancing the following projects involving Graphical Models:
