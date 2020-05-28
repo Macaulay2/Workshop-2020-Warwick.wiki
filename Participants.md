@@ -10,6 +10,7 @@ _(Alphabetical order by last name)_
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
 * [Lorenzo De Biase](https://lorenzodebiase.weebly.com/)
 * [Adam Czapliński](https://www.uni-siegen.de/fb6/numerik/nmitarbeiter/czaplinski/)
+* Claudia De Lazzari
 * [Tim Duff](https://timduff35.github.io/timduff35/)
 * [Claudia Fevola](https://www.mis.mpg.de/nlalg/members/claudia-fevola.html)
 * [Francesca Gandini](https://sites.google.com/a/umich.edu/gandini/)
@@ -30,6 +31,7 @@ _(Alphabetical order by last name)_
 * Harshit J Motwani
 * [Abhiram Natarajan](https://abhiramnatarajan.github.io/)
 * [Abhishek Pandey](abhishek3031pandey@gmail.com)
+* Peter Phelan
 * [Erika Pirnes](https://sites.google.com/view/erikapirnes)
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud/)
 * [Frank-Olaf Schreyer](https://www.math.uni-sb.de/ag/schreyer/)
@@ -45,11 +47,10 @@ _(Alphabetical order by last name)_
 * Ellie Thieu
 * [Daniele Turchetti](https://www.mathstat.dal.ca/~dturchetti/)
 *  Dharm Veer
+* [Timothy Xu](https://www.linkedin.com/in/TimothyXu/)
 * Magdalena Zielenkiewicz
 * [Paul Zinn-Justin](https://blogs.unimelb.edu.au/paul-zinn-justin/)
-* [Timothy Xu](https://www.linkedin.com/in/TimothyXu/)
-* Claudia De Lazzari
-* Peter Phelan
+
 
 
 
