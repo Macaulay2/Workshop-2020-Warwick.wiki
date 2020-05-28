@@ -14,6 +14,12 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 2. Implementing some of the applications of subalgebra and Khovanskii bases.
 * Michael Burr
 * Tim Duff
+* Nathan Nichols
+* Oliver Clarke
+* Kriti Goel
+* Alicia Tocino Sánchez
+* Ayah Almousa
+* Aaron Dall
 
 ### Toric Vector Bundles
 * Gregory G. Smith
@@ -21,7 +27,9 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 * Andreas Hochenegger
 * Ritvik Ramkumar
 * Evgeny Shinder
-
+* Martí Salat Moltó
+* Lauren Heller
+* Ben Hersey
 
 ### Tropical Geometry
 * Diane Maclagan
@@ -29,6 +37,8 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 * Daniele Turchetti
 * Francesca Gandini
 * Alessio Borzì
+* Yelena Mandelshtam
+* Andrew Tawfeek
 
 ### K3 surfaces 
 The goal is to implement known unirational constructions of lattice polarized K3 surfaces. 
@@ -44,11 +54,18 @@ The goal is to implement known unirational constructions of lattice polarized K3
 ### Uniform parameterization of Moduli Spaces
 * Frank Schreyer
 * Hans-Christian v.Bothmer
+* Fatemeh Rezaee
+* Claudia Fevola
+* Yuhan Jiang
+* Fereshteh Bahadorykhalily
+* Hanine Awada
 
 ### Numerical
 * Anton Leykin
 * Laurent Busé
 * Erika Pirnes
+* Justin Chen
+* 
 
 ### Bugfinding/Infrastructure
 * Paul Zinn-Justin
