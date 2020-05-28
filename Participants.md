@@ -16,6 +16,7 @@ _(Alphabetical order by last name)_
 * [Luis David Garcia Puente](https://www.shsu.edu/ldg005/)
 * [Kriti Goel](https://sites.google.com/view/kritigoel)
 * [Lorenzo Guerrieri](https://www.researchgate.net/profile/Lorenzo_Guerrieri2)
+* [Lauren Cranton Heller](http://math.berkeley.edu/~lch/)
 * [Andreas Hochenegger](http://sites.sns.it/hochenegger/)
 * [Michael Hoff](https://www.math.uni-sb.de/ag/schreyer/index.php/people/researchers/74-michael-hahn)
 * [Roser Homs](https://personal-homepages.mis.mpg.de/homspons/)
