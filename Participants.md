@@ -18,6 +18,7 @@ _(Alphabetical order by last name)_
 * [Lorenzo Guerrieri](https://www.researchgate.net/profile/Lorenzo_Guerrieri2)
 * [Andreas Hochenegger](http://sites.sns.it/hochenegger/)
 * [Michael Hoff](https://www.math.uni-sb.de/ag/schreyer/index.php/people/researchers/74-michael-hahn)
+* [Roser Homs](https://personal-homepages.mis.mpg.de/homspons/)
 * [Petr Hruby](https://petrhruby97.github.io/)
 * [Olga Kuznetsova](https://okuznetsova.com)
 * [Kisun Lee](https://people.math.gatech.edu/~klee669/index.html)
