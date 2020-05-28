@@ -25,3 +25,12 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 ### K3 surfaces 
 The goal is to implement known unirational constructions of lattice polarized K3 surfaces. 
 * Michael Hoff
+* Damiano Testa
+
+### BGG/TateOnProducts
+* Frank Schreyer
+* Yeongrak Kim
+
+###Uniform parameterization of Moduli Spaces
+* Frank Schreyer
+* Hans-Christian g.v.Bothmer
