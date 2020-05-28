@@ -6,6 +6,7 @@ Study of probabilistic graphical models has been a success story in Algebraic St
 2. Package implementing multi-treks and higher order tensors 
 * Carlos Améndola
 * Luis David García Puente
+* Tim Seynnaeve
 
 ### Khovanskii Bases
 Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  The accompanying theory has connections to Newton-Okounkov bodies, tropical geometry, and toric degenerations.  This project involves 
@@ -16,11 +17,18 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 
 ### Toric Vector Bundles
 * Gregory G. Smith
+* Milena Hering
+* Andreas Hochenegger
+* Ritvik Ramkumar
+* Evgeny Shinder
 
 
 ### Tropical Geometry
 * Diane Maclagan
 * Kalina Mincheva
+* Daniele Turchetti
+* Francesca Gandini
+* Alessio Borzì
 
 ### K3 surfaces 
 The goal is to implement known unirational constructions of lattice polarized K3 surfaces. 
@@ -30,7 +38,15 @@ The goal is to implement known unirational constructions of lattice polarized K3
 ### BGG/TateOnProducts
 * Frank Schreyer
 * Yeongrak Kim
+* Mahrud Sayrafi
+* Lorenzo De Biase
 
 ###Uniform parameterization of Moduli Spaces
 * Frank Schreyer
-* Hans-Christian g.v.Bothmer
+* Hans-Christian v.Bothmer
+
+###Numerical
+* Anton Leykin
+* Laurent Busé
+* Erika Pirnes
+
