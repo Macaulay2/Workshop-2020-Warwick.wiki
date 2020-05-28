@@ -9,6 +9,13 @@ Study of probabilistic graphical models has been a success story in Algebraic St
 * Tim Seynnaeve
 * Claudia De Lazzari
 * Adam Czapliński
+* Olga Kuznetsova
+* Nguyen Tam
+* Harshit J Motwani
+* Daniel Smolkin
+* Eriola Hoxhaj
+* Yassine El Maazouz
+* Avinoy Paul
 
 ### Khovanskii Bases
 Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  The accompanying theory has connections to Newton-Okounkov bodies, tropical geometry, and toric degenerations.  This project involves 
@@ -22,6 +29,10 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 * Alicia Tocino Sánchez
 * Ayah Almousa
 * Aaron Dall
+* Martí Salat Moltó
+* Edin Liđan
+
+
 
 ### Toric Vector Bundles
 * **Gregory G. Smith**
@@ -32,6 +43,11 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 * Martí Salat Moltó
 * Lauren Heller
 * Ben Hersey
+* Edin Liđan
+* Magdalena Zielenkiewicz
+* Maciej Galazka
+* Mesut Şahin
+* Djordje Baralic
 
 ### Tropical Geometry
 * Diane Maclagan
@@ -78,4 +94,4 @@ The goal is to implement known unirational constructions of lattice polarized K3
 ### Bugfinding/Infrastructure
 * Paul Zinn-Justin
 * Douglas Torrance
-
+* Daoji Huang
