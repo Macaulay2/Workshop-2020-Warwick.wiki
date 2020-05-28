@@ -25,6 +25,7 @@ _(Alphabetical order by last name)_
 * [Edin Liđan](https://github.com/EdinLidjan)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
 * [Yelena Mandelshtam](https://math.berkeley.edu/~yelena/)
+* [Kalina Mincheva](https://https://users.math.yale.edu/~km995/)
 * Harshit J Motwani
 * [Abhiram Natarajan](https://abhiramnatarajan.github.io/)
 * [Abhishek Pandey](abhishek3031pandey@gmail.com)
