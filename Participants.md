@@ -9,6 +9,7 @@ _(Alphabetical order by last name)_
 * [Laurent Busé](http://www-sop.inria.fr/members/Laurent.Buse/)
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
 * [Lorenzo De Biase](https://lorenzodebiase.weebly.com/)
+* [Dominic Bunnett](https://page.math.tu-berlin.de/~bunnett/)
 * [Adam Czapliński](https://www.uni-siegen.de/fb6/numerik/nmitarbeiter/czaplinski/)
 * Claudia De Lazzari
 * [Tim Duff](https://timduff35.github.io/timduff35/)
