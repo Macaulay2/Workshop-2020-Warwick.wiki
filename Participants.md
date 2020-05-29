@@ -6,12 +6,12 @@ _(Alphabetical order by last name)_
 * Fereshteh Bahadorykhalily
 * [Iman Bahmani J](http://calvino.polito.it/~imanbj)
 * [Alessio Borzì](https://sites.google.com/view/alessioborzi/)
+* [Dominic Bunnett](https://page.math.tu-berlin.de/~bunnett/)
 * [Michael Burr](https://cecas.clemson.edu/~burr2/)
 * [Laurent Busé](http://www-sop.inria.fr/members/Laurent.Buse/)
+* [Adam Czapliński](https://www.uni-siegen.de/fb6/numerik/nmitarbeiter/czaplinski/)
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
 * [Lorenzo De Biase](https://lorenzodebiase.weebly.com/)
-* [Dominic Bunnett](https://page.math.tu-berlin.de/~bunnett/)
-* [Adam Czapliński](https://www.uni-siegen.de/fb6/numerik/nmitarbeiter/czaplinski/)
 * Claudia De Lazzari
 * [Tim Duff](https://timduff35.github.io/timduff35/)
 * [Claudia Fevola](https://www.mis.mpg.de/nlalg/members/claudia-fevola.html)
@@ -46,9 +46,9 @@ _(Alphabetical order by last name)_
 * Sohail Iqbal 
 * [Daniel Smolkin](http://dan.smolk.in)
 * Giovanni Staglianò
+* Ellie Thieu
 * [Alicia Tocino](http://www.aliciatocino.com)
 * [Doug Torrance](https://webwork.piedmont.edu/~dtorrance/)
-* Ellie Thieu
 * [Daniele Turchetti](https://www.mathstat.dal.ca/~dturchetti/)
 *  Dharm Veer
 * [Timothy Xu](https://www.linkedin.com/in/TimothyXu/)
