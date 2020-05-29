@@ -31,7 +31,7 @@ _(Alphabetical order by last name)_
 * [Kalina Mincheva](https://users.math.yale.edu/~km995/)
 * Harshit J Motwani
 * [Abhiram Natarajan](https://abhiramnatarajan.github.io/)
-* Nathan Nichols
+* [Nathan Nichols](https://github.com/natelastname)
 * [Abhishek Pandey](abhishek3031pandey@gmail.com)
 * Peter Phelan
 * [Erika Pirnes](https://sites.google.com/view/erikapirnes)
