@@ -1,6 +1,6 @@
 ## Useful Commands:
 
-* `\git clone https://github.com/Macaulay2/Workshop-2020-Warwick.git` clones the workshop repository; effectively, it creates a local copy on your filesystem. You should run this command in the folder you want to contain the "Workshop-2020-Warwick" folder.
+* `git clone https://github.com/Macaulay2/Workshop-2020-Warwick.git` clones the workshop repository; effectively, it creates a local copy on your filesystem. You should run this command in the folder you want to contain the "Workshop-2020-Warwick" folder.
 * `cd Workshop-2020-Warwick/` navigates to the cloned workshop repository folder.
 * `git branch` checks what branch you're on
 * `git checkout -b BranchName` makes a copy of the branch you're on, names it BranchName, and checks it out.
