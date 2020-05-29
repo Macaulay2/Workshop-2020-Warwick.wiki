@@ -47,6 +47,7 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 * Mesut Şahin
 * Djordje Baralic
 * Martí Salat Moltó
+* Mahrud Sayrafi
 
 ### Tropical Geometry
 * Diane Maclagan
@@ -68,7 +69,6 @@ The goal is to implement known unirational constructions of lattice polarized K3
 ### BGG/TateOnProducts
 * **Frank Schreyer**
 * **Yeongrak Kim**
-* Mahrud Sayrafi
 * Lorenzo De Biase
 * Lorenzo Guerrieri
 * Lawrence J Barrott
