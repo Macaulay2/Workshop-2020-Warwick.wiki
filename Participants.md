@@ -2,6 +2,7 @@ _(Alphabetical order by last name)_
 
 * [Ayah Almousa](https://sites.google.com/view/ayah-almousa)
 * [Carlos Améndola](http://www.carlos-amendola.com)
+* Ahmed Ashraf
 * Fereshteh Bahadorykhalily
 * [Iman Bahmani J](http://calvino.polito.it/~imanbj)
 * [Alessio Borzì](https://sites.google.com/view/alessioborzi/)
