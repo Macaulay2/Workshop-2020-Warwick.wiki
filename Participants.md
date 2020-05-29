@@ -39,6 +39,7 @@ _(Alphabetical order by last name)_
 * Nima Shirinbayan
 * [Anurag Singh](https://sites.google.com/site/anuragshomepage/)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
+* [Mike Stillman](http://math.cornell.edu/~mike/)
 * Sohail Iqbal 
 * [Daniel Smolkin](http://dan.smolk.in)
 * Giovanni Staglianò
