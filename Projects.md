@@ -29,7 +29,6 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 * Alicia Tocino Sánchez
 * Ayah Almousa
 * Aaron Dall
-* Martí Salat Moltó
 * Edin Liđan
 * Emil Sköldberg
 
@@ -46,6 +45,7 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 * Magdalena Zielenkiewicz
 * Maciej Galazka
 * Mesut Şahin
+* Martí Salat Moltó
 * Djordje Baralic
 
 ### Tropical Geometry
