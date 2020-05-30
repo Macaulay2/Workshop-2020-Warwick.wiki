@@ -88,7 +88,7 @@ The goal is to implement known unirational constructions of lattice polarized K3
 * Claudia Fevola
 * Yuhan Jiang
 * Fereshteh Bahadorykhalily
-* Hanine Awada
+
 
 ### Numerical
 * **Anton Leykin**
