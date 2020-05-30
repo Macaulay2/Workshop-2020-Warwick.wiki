@@ -55,7 +55,7 @@ _(Alphabetical order by last name)_
 * [Timothy Xu](https://www.linkedin.com/in/TimothyXu/)
 * Magdalena Zielenkiewicz
 * [Paul Zinn-Justin](https://blogs.unimelb.edu.au/paul-zinn-justin/)
-
+* Yassine El Maazouz
 
 
 
