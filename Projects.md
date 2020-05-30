@@ -100,6 +100,7 @@ The goal is to implement known unirational constructions of lattice polarized K3
 * Petr Hruby
 * Tomas Pajdla
 * Anurag Singh
+* Abhishek Pandey
 
 ### Bugfinding/Infrastructure
 * Paul Zinn-Justin
