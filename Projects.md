@@ -33,7 +33,7 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 * Emil Sköldberg
 * Büşra Özden
 * Alessio D'Alì
-
+* Ilir Dema
 
 
 
@@ -102,6 +102,7 @@ The goal is to implement known unirational constructions of lattice polarized K3
 * Tomas Pajdla
 * Anurag Singh
 * Abhishek Pandey
+* Yairon Cid Ruiz
 
 ### Bugfinding/Infrastructure
 * Paul Zinn-Justin
