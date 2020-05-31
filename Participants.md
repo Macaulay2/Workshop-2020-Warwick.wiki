@@ -34,9 +34,10 @@ _(Alphabetical order by last name)_
 * [Yelena Mandelshtam](https://math.berkeley.edu/~yelena/)
 * [Kalina Mincheva](https://users.math.yale.edu/~km995/)
 * Harshit J Motwani
+* Ritika Nair
 * [Abhiram Natarajan](https://abhiramnatarajan.github.io/)
 * [Nathan Nichols](https://github.com/natelastname)
-* Ritika Nair
+
 * [Abhishek Pandey](abhishek3031pandey@gmail.com)
 * Peter Phelan
 * [Erika Pirnes](https://sites.google.com/view/erikapirnes)
