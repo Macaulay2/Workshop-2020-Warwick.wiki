@@ -36,10 +36,11 @@ _(Alphabetical order by last name)_
 * Harshit J Motwani
 * [Abhiram Natarajan](https://abhiramnatarajan.github.io/)
 * [Nathan Nichols](https://github.com/natelastname)
+* Ritika Nair
 * [Abhishek Pandey](abhishek3031pandey@gmail.com)
 * Peter Phelan
 * [Erika Pirnes](https://sites.google.com/view/erikapirnes)
-* Ritika Nair
+
 * [Mesut Sahin](http://yunus.hacettepe.edu.tr/~mesut.sahin/)
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud/)
 * [Frank-Olaf Schreyer](https://www.math.uni-sb.de/ag/schreyer/)
