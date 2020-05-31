@@ -34,6 +34,7 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 * Büşra Özden
 * Alessio D'Alì
 * Ilir Dema
+* Peter Phelan
 
 
 
@@ -80,7 +81,6 @@ The goal is to implement known unirational constructions of lattice polarized K3
 * Lawrence J Barrott
 * Keller VandeBogert
 * Dharm Veer
-* Peter Phelan
 * Dominic Bunnett
 
 ### Uniform parameterization of Moduli Spaces
