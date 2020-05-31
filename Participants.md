@@ -48,6 +48,7 @@ _(Alphabetical order by last name)_
 * Sohail Iqbal 
 * [Daniel Smolkin](http://dan.smolk.in)
 * Giovanni Staglianò
+* Josef Svoboda
 * Ellie Thieu
 * [Alicia Tocino](http://www.aliciatocino.com)
 * [Doug Torrance](https://webwork.piedmont.edu/~dtorrance/)
