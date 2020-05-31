@@ -51,6 +51,7 @@ _(Alphabetical order by last name)_
 * [Alicia Tocino](http://www.aliciatocino.com)
 * [Doug Torrance](https://webwork.piedmont.edu/~dtorrance/)
 * [Daniele Turchetti](https://www.mathstat.dal.ca/~dturchetti/)
+* [Keller VandeBogert](https://sites.google.com/view/kellervandebogert/home)
 *  Dharm Veer
 * [Timothy Xu](https://www.linkedin.com/in/TimothyXu/)
 * Magdalena Zielenkiewicz
