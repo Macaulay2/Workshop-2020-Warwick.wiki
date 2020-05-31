@@ -60,5 +60,5 @@ _(Alphabetical order by last name)_
 * Yassine El Maazouz
 * Busra Ozden
 * Ruoxi Li
-
+* Aarti Patle
 
