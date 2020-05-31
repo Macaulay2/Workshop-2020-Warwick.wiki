@@ -10,3 +10,5 @@
 * `git push` pushes the commit to the remote copy of your branch
 * `git push --set-upstream origin BranchName` sets up remote tracking when you push the branch BranchName for the first time
 
+## Other links
+This page was copied from the Cleveland 2020 workshop (thanks!).  Previous workshops also have comprehensive how-tos.  For example, have a look at the info from the [Leipzig workshop](https://github.com/Macaulay2/Workshop-2018-Leipzig/blob/master/HowToGit/howto.md), and the [Madison workshop.](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Git-Info)
