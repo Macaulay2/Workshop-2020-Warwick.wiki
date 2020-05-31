@@ -24,6 +24,7 @@ _(Alphabetical order by last name)_
 * [Michael Hoff](https://www.math.uni-sb.de/ag/schreyer/index.php/people/researchers/74-michael-hahn)
 * [Roser Homs](https://personal-homepages.mis.mpg.de/homspons/)
 * [Petr Hruby](https://petrhruby97.github.io/)
+* [Yeongrak Kim](https://sites.google.com/view/yeongrak)
 * [Olga Kuznetsova](https://okuznetsova.com)
 * [Kisun Lee](https://people.math.gatech.edu/~klee669/index.html)
 * [Edin Liđan](https://github.com/EdinLidjan)
