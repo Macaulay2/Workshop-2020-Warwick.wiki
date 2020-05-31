@@ -31,7 +31,7 @@ All times are UK times (BST - GMT+1).  Add 1 for CEST, and subtract 5 for EDT.
 ### Friday
 * 12:00-12:30 Ask Mike and Dan 
 * 12:30-15:00 Projects
-* 15:00-16:00 Presentations
-* 16:00-17:00 What next/wrap-up
+* 15:00-16:00 Group Presentations
+* 16:00-17:00 What's next/wrap-up
 
 
