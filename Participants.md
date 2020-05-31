@@ -16,6 +16,7 @@ _(Alphabetical order by last name)_
 * Claudia De Lazzari
 * [Tim Duff](https://timduff35.github.io/timduff35/)
 * [Claudia Fevola](https://www.mis.mpg.de/nlalg/members/claudia-fevola.html)
+* [Maciej Galazka](httpp://www.mimuw.edu.pl/~mgalazka/
 * [Francesca Gandini](https://sites.google.com/a/umich.edu/gandini/)
 * [Luis David Garcia Puente](https://www.shsu.edu/ldg005/)
 * [Kriti Goel](https://sites.google.com/view/kritigoel)
