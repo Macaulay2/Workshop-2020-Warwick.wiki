@@ -35,6 +35,8 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 * Alessio D'Alì
 * Ilir Dema
 * Peter Phelan
+* Ritika Nair
+* Dipak Kumar Pradhan
 
 
 
