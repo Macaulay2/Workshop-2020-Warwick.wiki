@@ -49,6 +49,7 @@ _(Alphabetical order by last name)_
 * [Tim Seynnaeve](https://www.mis.mpg.de/combag/members/tim-seynnaeve.html)
 * Nima Shirinbayan
 * [Anurag Singh](https://sites.google.com/site/anuragshomepage/)
+* [Emil Sköldberg](https://www.nuigalway.ie/science/school-of-maths/staff-profiles/academic/emilskoldberg/)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * [Mike Stillman](http://math.cornell.edu/~mike/)
 * Sohail Iqbal 
