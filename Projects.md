@@ -1,7 +1,7 @@
 If your name is missing, add it to the group you would prefer to join.  If you move groups, move your name here!
 
 ### Algebraic Statistics
-Study of probabilistic graphical models has been a success story in Algebraic Statistics. Two possible goals are advancing the following projects involving Graphical Models:
+The study of probabilistic graphical models has been a success story in Algebraic Statistics. Two possible goals are advancing the following projects involving Graphical Models:
 1. Package for MLE computation
 2. Package implementing multi-treks and higher order tensors 
 * **Carlos Améndola**
