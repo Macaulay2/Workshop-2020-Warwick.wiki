@@ -82,6 +82,7 @@ The goal is to implement known unirational constructions of lattice polarized K3
 * Lorenzo De Biase
 * Lorenzo Guerrieri
 * Lawrence J Barrott
+* Mahrud Sayrafi
 * Keller VandeBogert
 * Dharm Veer
 * Dominic Bunnett
