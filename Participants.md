@@ -6,6 +6,7 @@ _(Alphabetical order by last name)_
 * Ahmed Ashraf
 * Fereshteh Bahadorykhalily
 * [Iman Bahmani J](http://calvino.polito.it/~imanbj)
+* Lawrence J Barrott
 * [Alessio Borzì](https://sites.google.com/view/alessioborzi/)
 * [Dominic Bunnett](https://page.math.tu-berlin.de/~bunnett/)
 * [Michael Burr](https://cecas.clemson.edu/~burr2/)
