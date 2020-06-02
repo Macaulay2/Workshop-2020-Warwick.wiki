@@ -56,6 +56,7 @@ _(Alphabetical order by last name)_
 * [Daniel Smolkin](http://dan.smolk.in)
 * Giovanni Staglianò
 * Josef Svoboda
+* [Damiano Testa](https://homepages.warwick.ac.uk/~maskal/zone)
 * Ellie Thieu
 * [Alicia Tocino](http://www.aliciatocino.com)
 * [Doug Torrance](https://webwork.piedmont.edu/~dtorrance/)
