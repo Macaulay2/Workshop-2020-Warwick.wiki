@@ -16,6 +16,7 @@ The study of probabilistic graphical models has been a success story in Algebrai
 * Eriola Hoxhaj
 * Yassine El Maazouz
 * Avinoy Paul
+* Roser Homs Pons
 
 ### Khovanskii Bases
 Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  The accompanying theory has connections to Newton-Okounkov bodies, tropical geometry, and toric degenerations.  This project involves 
@@ -104,7 +105,6 @@ The goal is to implement known unirational constructions of lattice polarized K3
 * Erika Pirnes
 * Justin Chen
 * Iman Bahmani Jafarloo
-* Roser Homs Pons
 * Kisun Lee
 * Petr Hruby
 * Tomas Pajdla
