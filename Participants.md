@@ -31,6 +31,7 @@ _(Alphabetical order by last name)_
 * [Yeongrak Kim](https://sites.google.com/view/yeongrak)
 * [Olga Kuznetsova](https://okuznetsova.com)
 * [Kisun Lee](https://people.math.gatech.edu/~klee669/index.html)
+* [Anton Leykin](https://people.math.gatech.edu/~aleykin3/)
 * [Edin Liđan](https://github.com/EdinLidjan)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
 * [Yelena Mandelshtam](https://math.berkeley.edu/~yelena/)
