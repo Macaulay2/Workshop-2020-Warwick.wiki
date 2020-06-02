@@ -42,6 +42,7 @@ _(Alphabetical order by last name)_
 * [Abhiram Natarajan](https://abhiramnatarajan.github.io/)
 * [Nathan Nichols](https://github.com/natelastname)
 
+* [Tomas Pajdla](http://people.ciirc.cvut.cz/~pajdla/)
 * [Abhishek Pandey](abhishek3031pandey@gmail.com)
 * Peter Phelan
 * [Erika Pirnes](https://sites.google.com/view/erikapirnes)
