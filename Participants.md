@@ -7,7 +7,7 @@ _(Alphabetical order by last name)_
 * Fereshteh Bahadorykhalily
 * [Iman Bahmani J](http://calvino.polito.it/~imanbj)
 * Lawrence J Barrott
-* [Alessio Borzì](https://sites.google.com/view/alessioborzi/)
+* [Alessio Borzì](https://alessioborzi.github.io/)
 * [Dominic Bunnett](https://page.math.tu-berlin.de/~bunnett/)
 * [Michael Burr](https://cecas.clemson.edu/~burr2/)
 * [Laurent Busé](http://www-sop.inria.fr/members/Laurent.Buse/)
