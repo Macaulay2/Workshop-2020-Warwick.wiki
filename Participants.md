@@ -11,6 +11,7 @@ _(Alphabetical order by last name)_
 * [Dominic Bunnett](https://page.math.tu-berlin.de/~bunnett/)
 * [Michael Burr](https://cecas.clemson.edu/~burr2/)
 * [Laurent Busé](http://www-sop.inria.fr/members/Laurent.Buse/)
+* [Justin Chen](https://people.math.gatech.edu/~jchen646/)
 * [Ollie Clarke](http://www.bristol.ac.uk/maths/people/ollie-clarke/)
 * [Adam Czapliński](https://www.uni-siegen.de/fb6/numerik/nmitarbeiter/czaplinski/)
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
