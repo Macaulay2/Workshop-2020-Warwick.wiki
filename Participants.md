@@ -14,6 +14,7 @@ _(Alphabetical order by last name)_
 * [Ollie Clarke](http://www.bristol.ac.uk/maths/people/ollie-clarke/)
 * [Adam Czapliński](https://www.uni-siegen.de/fb6/numerik/nmitarbeiter/czaplinski/)
 * [Alessio D'Alì](http://www.dima.unige.it/~dali/index.html)
+* [Aaron Dall](https://aarondall.com)
 * [Lorenzo De Biase](https://lorenzodebiase.weebly.com/)
 * Claudia De Lazzari
 * [Tim Duff](https://timduff35.github.io/timduff35/)
