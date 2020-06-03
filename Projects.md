@@ -71,6 +71,7 @@ Subalgebra and Khovanskii bases adapt the ideas of Groebner bases to algebras.  
 * Josef Svoboda
 * Ellie Thieu
 * Timothy Xu
+* Alejandro Vargas
 
 ### K3 surfaces 
 The goal is to implement known unirational constructions of lattice polarized K3 surfaces. 
