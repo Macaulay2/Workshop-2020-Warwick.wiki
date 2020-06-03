@@ -3,7 +3,7 @@ _(Alphabetical order by last name)_
 * [Ayah Almousa](https://sites.google.com/view/ayah-almousa)
 * Kubilay Altınoymak
 * [Carlos Améndola](http://www.carlos-amendola.com)
-* Ahmed Ashraf
+* [Ahmed Ashraf](http://publish.uwo.ca/~aashra9/)
 * Fereshteh Bahadorykhalily
 * [Iman Bahmani J](http://calvino.polito.it/~imanbj)
 * Lawrence J Barrott
