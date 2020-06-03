@@ -18,6 +18,7 @@ _(Alphabetical order by last name)_
 * [Aaron Dall](https://aarondall.com)
 * [Lorenzo De Biase](https://lorenzodebiase.weebly.com/)
 * Claudia De Lazzari
+* Ilir Dema
 * [Tim Duff](https://timduff35.github.io/timduff35/)
 * [Claudia Fevola](https://www.mis.mpg.de/nlalg/members/claudia-fevola.html)
 * [Maciej Galazka](http://www.mimuw.edu.pl/~mgalazka/)
@@ -76,4 +77,4 @@ _(Alphabetical order by last name)_
 * Ruoxi Li
 * Yagmur Cakiroglu
 * Dipak kumar Pradhan
-* Ilir Dema
+
