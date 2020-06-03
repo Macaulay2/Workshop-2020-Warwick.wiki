@@ -12,7 +12,6 @@ The study of probabilistic graphical models has been a success story in Algebrai
 * Olga Kuznetsova
 * Harshit J Motwani
 * Daniel Smolkin
-* Eriola Hoxhaj
 * Yassine El Maazouz
 * Avinoy Paul
 * Roser Homs Pons
@@ -96,6 +95,7 @@ The goal is to implement known unirational constructions of lattice polarized K3
 * Claudia Fevola
 * Yuhan Jiang
 * Fereshteh Bahadorykhalily
+* Eriola Hoxhaj
 
 
 ### Numerical
