@@ -10,7 +10,6 @@ The study of probabilistic graphical models has been a success story in Algebrai
 * Claudia De Lazzari
 * Adam Czapliński
 * Olga Kuznetsova
-* Nguyen Tam
 * Harshit J Motwani
 * Daniel Smolkin
 * Eriola Hoxhaj
