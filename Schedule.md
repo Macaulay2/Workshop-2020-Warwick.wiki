@@ -27,6 +27,7 @@ All times are UK times (BST - GMT+1).  Add 1 for CEST, and subtract 5 for EDT.
 * 13:00-14:00 Ask Mike and Dan
 * 14:00-16:00 Projects
 * 16:00-17:00 Group Presentations
+* 17:15-17:45 M2 internals logistics meeting
 
 ### Friday
 * 12:00-12:30 Ask Mike and Dan 
